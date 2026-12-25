@@ -1,0 +1,9 @@
+<resources>
+    <!-- Dùng cho layout-land. Màn hình thấp (điện thoại xoay ngang) dùng cỡ gọn -->
+    <dimen name="pad">16dp</dimen>
+    <dimen name="gap">6dp</dimen>
+    <dimen name="btn">48dp</dimen>
+    <dimen name="btn_margin">3dp</dimen>
+    <dimen name="btn_pad">11dp</dimen>
+    <dimen name="title_size">18sp</dimen>
+</resources>

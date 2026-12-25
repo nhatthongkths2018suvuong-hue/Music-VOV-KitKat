@@ -1,0 +1,8 @@
+<resources>
+    <dimen name="pad">24dp</dimen>
+    <dimen name="gap">16dp</dimen>
+    <dimen name="btn">64dp</dimen>
+    <dimen name="btn_margin">6dp</dimen>
+    <dimen name="btn_pad">14dp</dimen>
+    <dimen name="title_size">22sp</dimen>
+</resources>

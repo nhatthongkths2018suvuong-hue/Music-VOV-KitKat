@@ -1,0 +1,14 @@
+VOV 1|https://audio-lss.vov.vn/live/vov1.m3u8
+VOV 2|https://audio-lss.vov.vn/live/vov2.m3u8
+VOV 3|https://audio-lss.vov.vn/live/vov3.m3u8
+VOV 5|https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8
+VOV Giao thông Hà Nội|https://str.vov.gov.vn/vovlive/vovGTHN.sdp_aac/playlist.m3u8
+VOV Giao thông Hồ Chí Minh|https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/playlist.m3u8
+VOV sonata|https://audio-lss.vov.vn/live/sonata.m3u8
+VOH FM 99.9Mhz|https://freem3u.xyz/api/live/play.m3u8?vid=10037
+VOH FM 95.6Mhz|https://freem3u.xyz/api/live/play.m3u8?vid=10039
+VOH FM 87.7Mhz|https://freem3u.xyz/api/live/play.m3u8?vid=10038
+VOH AM 610Khz|https://freem3u.xyz/api/live/play.m3u8?vid=10036
+VOH FM 92 - 92.5 MHz|https://freem3u.xyz/api/live/play.m3u8?vid=10040
+Lạng Sơn|https://stream.langsontv.vn/live/285dabcfc94f52b458688fe7f601524816e/chunklist.m3u8
+Radio Nhạc Vàng Xưa|https://stream.zeno.fm/x2z45v7d84zuv
