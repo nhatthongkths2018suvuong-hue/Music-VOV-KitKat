@@ -13,7 +13,7 @@ import javax.net.ssl.TrustManagerFactory
 object Tls {
     private var done = false
     fun install(ctx: Context) {
-        if (done) return
+        if (done || android.os.Build.VERSION.SDK_INT >= 24) return
         try {
             val provider = Conscrypt.newProvider()
             Security.insertProviderAt(provider, 1)
