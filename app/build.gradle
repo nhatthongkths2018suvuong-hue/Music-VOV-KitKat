@@ -9,7 +9,7 @@ android {
         applicationId 'com.example.musicbox.vov'
         minSdk 19
         targetSdk 24
-        ndk { abiFilters 'armeabi-v7a' }
+        ndk { abiFilters 'armeabi-v7a', 'arm64-v8a' }
         resourceConfigurations += ['en', 'vi']
         versionCode 2
         versionName '1.1-vov'
